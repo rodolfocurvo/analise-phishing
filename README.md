@@ -1,3 +1,5 @@
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
+
 # Laboratório de Análise de Phishing
 
 Projeto de portfólio em cibersegurança: análise estruturada de e-mails suspeitos, identificando indicadores de phishing e documentando a investigação como um analista SOC N1 faria.
